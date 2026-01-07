@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "R53Me7dM8cVL17zjZDyoRxQTVVRFUZzonuWFD5fRyPw=",
+  "Source": "ExportToExcelAPI",
+  "BasePath": "_content/ExportToExcelAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,6 @@
+@ExportToExcelAPI_HostAddress = http://localhost:5122
+
+GET {{ExportToExcelAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
